@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edilizia Artigiana di Picconi Giancarlo | Ossi</title>
+    <meta name="description" content="Impresa edile professionale a Ossi (SS). Ristrutturazioni, muratura, cartongesso, cappotti termici e rifacimento tetti.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Edilizia Artigiana</div>
+            <ul class="nav-links">
+                <li><a href="#about">Chi siamo</a></li>
+                <li><a href="#services">Servizi</a></li>
+                <li><a href="#why">Perché sceglierci</a></li>
+                <li><a href="#testimonials">Testimonial</a></li>
+                <li><a href="#contact">Contatti</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="container hero-content">
+        <h1>Edilizia Artigiana</h1>
+        <h2>di Picconi Giancarlo</h2>
+        <p>Costruzioni e ristrutturazioni eseguite con precisione artigianale e cura dei dettagli.</p>
+        <a href="#contact" class="btn">Richiedi un preventivo</a>
+    </div>
+</section>
+
+<section id="about" class="about reveal">
+    <div class="container">
+        <h2>Chi siamo</h2>
+        <p><strong>Edilizia Artigiana di Picconi Giancarlo</strong> è un’impresa edile con esperienza nel settore delle costruzioni e delle ristrutturazioni.</p>
+        <p>Seguiamo ogni lavoro con cura, dalla progettazione alla realizzazione, garantendo risultati solidi, duraturi e rifiniti nei dettagli.</p>
+        <p>Operiamo a <strong>Ossi (SS)</strong> e in tutta la provincia di Sassari.</p>
+    </div>
+</section>
+
+<section id="why" class="why reveal">
+    <div class="container">
+        <h2>Perché sceglierci</h2>
+        <ul class="why-list">
+            <li>🧱 Esperienza artigianale</li>
+            <li>⏱️ Puntualità e affidabilità</li>
+            <li>⭐ Materiali di qualità</li>
+            <li>📐 Cura dei dettagli</li>
+        </ul>
+    </div>
+</section>
+
+<section id="services" class="services reveal">
+    <div class="container">
+        <h2>I nostri servizi</h2>
+        <ul class="services-list">
+            <li>Ristrutturazioni complete</li>
+            <li>Muratura tradizionale</li>
+            <li>Cartongesso</li>
+            <li>Cappotti termici</li>
+            <li>Rifacimento tetti</li>
+            <li>Piastrellatura</li>
+            <li>Manutenzione edifici</li>
+        </ul>
+    </div>
+</section>
+
+<section id="testimonials" class="testimonials reveal">
+    <div class="container">
+        <h2>Testimonial</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <p>“Lavoro impeccabile e puntualità assoluta. Consigliatissimi!”</p>
+                <span>– Mario R.</span>
+            </div>
+            <div class="testimonial-card">
+                <p>“Professionalità e attenzione ai dettagli in ogni fase della ristrutturazione.”</p>
+                <span>– Lucia P.</span>
+            </div>
+            <div class="testimonial-card">
+                <p>“Edilizia Artigiana ha trasformato la nostra casa esattamente come volevamo.”</p>
+                <span>– Antonio C.</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact reveal">
+    <div class="container">
+        <h2>Contatti</h2>
+        <p>📍 Via Tissi 11a – 07045 Ossi (SS)</p>
+        <p>📞 <a href="tel:+393382394035">+39 338 2394035</a></p>
+        <p>📧 <a href="mailto:ediliziaartigiana67@tiscali.it">ediliziaartigiana67@tiscali.it</a></p>
+        <a class="btn whatsapp" href="https://wa.me/393382394035" target="_blank" rel="noopener noreferrer">Contattaci su WhatsApp</a>
+    </div>
+</section>
+
+<footer>
+    <div class="container footer-content">
+        <p>© 2026 Edilizia Artigiana di Picconi Giancarlo</p>
+    </div>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
